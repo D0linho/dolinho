@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+    --laranja-claro: #ff0000;
+    --fundo-escuro: #1a1a1a; /* nova variável para cor de fundo do site */
+}
+
+
+body {
+    font-size: 1rem;
+    font-family: 'Bebas Neue';
+    background-color: var(--fundo-escuro);
+
+}
+
+
+header {
+    background-color: #1a1a1a;
+}
+
+
+section {
+    padding-bottom: 5rem;
+}
+
+
+.nav-link {
+    color:#ff0000(0, 100%, 50%, 0.856);
+    font-weight: 600;
+}
+
+.inicio-fundo {
+    /* aula 3 */
+    background-image: url('img/4965007.jpg');
+    /* Substitua pelo caminho da sua imagem */
+    background-size: cover;
+    background-position: right;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+/* posicionamento para a imagem à direita */
+.inicio-fundo {
+    background-image: url('img/doom-background.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 350px;
+    margin: 0 auto;
+}
+
+
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+
+.botao-inicio {
+    background-color: var(--laranja-claro);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--laranja-claro);
+}
+
+
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    /* background: url('img/flor.png') top right no-repeat, 
+       url('img/flor-esquerda.png') bottom left no-repeat; */
+    /* background-size: 180px 180px; */
+}
+
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    /* Garante que o conteúdo fica acima das imagens do background */
+    background-color: #1a1a1a;
+}
+
+
+h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--laranja-claro);
+
+}
+
+#galeria {
+    background-color: #d1d1d1;
+
+}
+
+
+
+#contato {
+    background-size: cover;
+    padding: 4rem 0;
+    /* Espaçamento interno para a seção de contato */
+
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    /* Espaçamento interno dentro do formulário */
+    border-radius: 10px;
+    /* Borda arredondada para o formulário */
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.1);
+    /* Sombra suave para destacar o formulário */
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: #bebebe;
+    border: none;
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #bebebe;
+}
+  
+h1, h2, h3 {
+    font-family: 'Lemon', serif;
+    color: var
+    background-color:#ff0000; /* Remova se não quiser o fundo vermelho nos títulos */
+}
+
