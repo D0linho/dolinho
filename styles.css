@@ -130,7 +130,7 @@ h2 {
     /* Espaçamento interno dentro do formulário */
     border-radius: 10px;
     /* Borda arredondada para o formulário */
-    box-shadow: 0 0 10px rgba(255, 0, 0, 0.1);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
     /* Sombra suave para destacar o formulário */
     font-weight: bold;
 }
@@ -148,6 +148,12 @@ h2 {
 h1, h2, h3 {
     font-family: 'Lemon', serif;
     color: var
-    background-color:#ff0000; /* Remova se não quiser o fundo vermelho nos títulos */
+    background-color#ff0000; /* Remova se não quiser o fundo vermelho nos títulos */
+}
+
+body {
+   background-color: #1a1a1a;
+  color: #ffffff;
+
 }
 
